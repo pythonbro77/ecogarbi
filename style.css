@@ -1,0 +1,44 @@
+body {
+    background-color: lightgray; 
+}
+
+.contenedor {
+            display: flex; 
+            align-items: center; 
+            gap: 15px; 
+        }
+
+        .boton-pregunta {
+           
+            background-color: #f8f9fa;
+            border: 1px solid #ced4da;
+            border-radius: 50%; 
+            width: 30px;
+            height: 30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            color: #007bff;
+            transition: background-color 0.3s, transform 0.1s;
+        }
+
+        .boton-pregunta:hover {
+            background-color: #e2e6ea;
+        }
+        
+       
+        #mensaje {
+            font-size: 16px;
+            font-family: sans-serif;
+            color: #343a40;
+            opacity: 0; 
+            transition: opacity 0.5s; 
+        }
+
+        
+        .mostrar {
+            opacity: 1 !important; 
+        }
